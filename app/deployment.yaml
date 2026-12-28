@@ -4,7 +4,7 @@ metadata:
   name: demo-web
 spec:
   # nombre de copies (pods) voulues
-  replicas: 2
+  replicas: 3
   selector:
     matchLabels:
       app: demo-web
@@ -16,6 +16,6 @@ spec:
       containers:
         - name: web
           # image du serveur web : une version precise, jamais "latest"
-          image: nginx:1.25
+          image: nginx:1.27
           ports:
             - containerPort: 80
